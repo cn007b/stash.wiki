@@ -1,0 +1,1 @@
+Main wiki page for [stash](https://github.com/cn007b/stash) repo.
